@@ -104,8 +104,8 @@ def verify_v2_parity() -> int:
 
 def verify_open_csvs() -> int:
     csv_files = sorted((ROOT / "datasets").rglob("*.csv"))
-    if len(csv_files) < 24:
-        raise AssertionError(f"Expected >= 24 open CSV datasets, found {len(csv_files)}")
+    if len(csv_files) < 36:
+        raise AssertionError(f"Expected >= 36 open CSV datasets, found {len(csv_files)}")
     for path in csv_files:
         with path.open("r", encoding="utf-8", newline="") as f:
             rows = list(csv.reader(f))

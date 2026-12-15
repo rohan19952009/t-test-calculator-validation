@@ -13,10 +13,10 @@
     "totalCases": 1432
   },
   "vitest": {
-    "testFiles": 16,
-    "passedTestFiles": 16,
-    "totalTests": 114,
-    "passedTests": 114,
+    "testFiles": 21,
+    "passedTestFiles": 21,
+    "totalTests": 134,
+    "passedTests": 134,
     "failedTests": 0
   }
 }
