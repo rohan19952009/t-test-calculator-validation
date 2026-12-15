@@ -1,0 +1,89 @@
+{
+  "seed": 20261215,
+  "trialsPerScenario": 10000,
+  "nominalAlpha": 0.05,
+  "scipyVersion": "1.18.1",
+  "canonicalBenchmark": {
+    "groupA": [
+      12,
+      14,
+      16,
+      19,
+      20
+    ],
+    "groupB": [
+      9,
+      10,
+      11,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "welch": {
+      "t": 2.60541,
+      "df": 5.875564,
+      "p": 0.041156
+    },
+    "student": {
+      "t": 2.931438,
+      "df": 11,
+      "p": 0.013655
+    }
+  },
+  "scenarios": [
+    {
+      "id": "equal-balanced",
+      "label": "Equal Variance, Balanced (n=15,15; sd=1,1)",
+      "shortLabel": "Equal Var (15 vs 15)",
+      "n1": 15,
+      "n2": 15,
+      "sd1": 1.0,
+      "sd2": 1.0,
+      "nominalAlpha": 0.05,
+      "welchType1RatePct": 5.06,
+      "studentType1RatePct": 5.12,
+      "leveneTwoStageType1RatePct": 5.1
+    },
+    {
+      "id": "unequal-small-larger-sd",
+      "label": "Small Group Has 3x SD (n=10,30; sd=3,1)",
+      "shortLabel": "Small n, 3x SD (10 vs 30)",
+      "n1": 10,
+      "n2": 30,
+      "sd1": 3.0,
+      "sd2": 1.0,
+      "nominalAlpha": 0.05,
+      "welchType1RatePct": 4.73,
+      "studentType1RatePct": 20.23,
+      "leveneTwoStageType1RatePct": 5.71
+    },
+    {
+      "id": "unequal-small-4x-sd",
+      "label": "Small Group Has 4x SD (n=8,24; sd=4,1)",
+      "shortLabel": "Small n, 4x SD (8 vs 24)",
+      "n1": 8,
+      "n2": 24,
+      "sd1": 4.0,
+      "sd2": 1.0,
+      "nominalAlpha": 0.05,
+      "welchType1RatePct": 5.05,
+      "studentType1RatePct": 23.98,
+      "leveneTwoStageType1RatePct": 5.8
+    },
+    {
+      "id": "unequal-large-larger-sd",
+      "label": "Large Group Has 3x SD (n=30,10; sd=3,1)",
+      "shortLabel": "Large n, 3x SD (30 vs 10)",
+      "n1": 30,
+      "n2": 10,
+      "sd1": 3.0,
+      "sd2": 1.0,
+      "nominalAlpha": 0.05,
+      "welchType1RatePct": 4.98,
+      "studentType1RatePct": 0.34,
+      "leveneTwoStageType1RatePct": 4.5
+    }
+  ]
+}

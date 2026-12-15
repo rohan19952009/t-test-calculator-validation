@@ -1,0 +1,522 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "Independent 25-case mathematical reference benchmark covering one-sample, paired, Welch, pooled Student, p-value tails, critical values, one-sided CIs, extreme offsets, and fractional degrees of freedom. Verified against SciPy and R stats::t.test.",
+  "cases": [
+    {
+      "id": "REF-01",
+      "category": "one-sample",
+      "description": "Prompt Case 1: One-sample two-sided [9,10,11,12,13] vs mu0=10",
+      "input": {
+        "values": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "nullMean": 10,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 1.414213562373095,
+        "df": 4,
+        "p": 0.2301996410804989
+      }
+    },
+    {
+      "id": "REF-02",
+      "category": "paired",
+      "description": "Prompt Case 2: Paired A=[10,12,14,16,18], B=[8,11,12,13,16], diff=A-B",
+      "input": {
+        "a": [
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "b": [
+          8,
+          11,
+          12,
+          13,
+          16
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 6.324555320336758,
+        "df": 4,
+        "p": 0.0031982021523353065
+      }
+    },
+    {
+      "id": "REF-03",
+      "category": "two-sample-welch",
+      "description": "Prompt Case 3: Welch unequal n and variance A=[12,14,16,19,20], B=[9,10,11,11,12,13,14,15]",
+      "input": {
+        "a": [
+          12,
+          14,
+          16,
+          19,
+          20
+        ],
+        "b": [
+          9,
+          10,
+          11,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 2.6054098680688473,
+        "df": 5.8755640510472755,
+        "p": 0.0411562281662835
+      }
+    },
+    {
+      "id": "REF-04",
+      "category": "two-sample-student",
+      "description": "Prompt Case 4: Pooled Student same groups as Case 3",
+      "input": {
+        "a": [
+          12,
+          14,
+          16,
+          19,
+          20
+        ],
+        "b": [
+          9,
+          10,
+          11,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 2.9314379213817547,
+        "df": 11,
+        "p": 0.013655254663692811
+      }
+    },
+    {
+      "id": "REF-05",
+      "category": "p-value",
+      "description": "Prompt Case 5: Two-sided p-value from t=2.1, df=10",
+      "input": {
+        "t": 2.1,
+        "df": 10,
+        "alternative": "two-sided"
+      },
+      "expected": {
+        "p": 0.06207724420221853
+      }
+    },
+    {
+      "id": "REF-06",
+      "category": "critical-value",
+      "description": "Prompt Case 6: Two-sided critical value df=10, alpha=0.05",
+      "input": {
+        "df": 10,
+        "alpha": 0.05,
+        "twoSided": true
+      },
+      "expected": {
+        "tCritical": 2.2281388519862753
+      }
+    },
+    {
+      "id": "REF-07",
+      "category": "paired",
+      "description": "Feature C Reversed Pairing: A=[10,12,14,16,18], B=[16,13,12,11,8]",
+      "input": {
+        "a": [
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "b": [
+          16,
+          13,
+          12,
+          11,
+          8
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 0.7402332101976052,
+        "df": 4,
+        "p": 0.5002523429347923
+      }
+    },
+    {
+      "id": "REF-08",
+      "category": "one-sample",
+      "description": "One-sample greater alternative [9,10,11,12,13] vs mu0=10",
+      "input": {
+        "values": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "nullMean": 10,
+        "alternative": "greater",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 1.414213562373095,
+        "df": 4,
+        "p": 0.11509982054024945
+      }
+    },
+    {
+      "id": "REF-09",
+      "category": "one-sample",
+      "description": "One-sample less alternative [9,10,11,12,13] vs mu0=10",
+      "input": {
+        "values": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "nullMean": 10,
+        "alternative": "less",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 1.414213562373095,
+        "df": 4,
+        "p": 0.8849001794597505
+      }
+    },
+    {
+      "id": "REF-10",
+      "category": "one-sample",
+      "description": "Negative values one-sample [-15,-12,-10,-8,-5] vs mu0=-8",
+      "input": {
+        "values": [
+          -15,
+          -12,
+          -10,
+          -8,
+          -5
+        ],
+        "nullMean": -8,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": -1.174440439029407,
+        "df": 4,
+        "p": 0.305364664884921
+      }
+    },
+    {
+      "id": "REF-11",
+      "category": "one-sample",
+      "description": "Large offset numerical stability (Welford test): [1e9+1, 1e9+2, 1e9+3, 1e9+4, 1e9+5] vs mu0=1e9+2",
+      "input": {
+        "values": [
+          1000000001,
+          1000000002,
+          1000000003,
+          1000000004,
+          1000000005
+        ],
+        "nullMean": 1000000002,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 1.414213562373095,
+        "df": 4,
+        "p": 0.2301996410804989
+      }
+    },
+    {
+      "id": "REF-12",
+      "category": "two-sample-welch",
+      "description": "Welch equal means (t=0, p=1)",
+      "input": {
+        "a": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "b": [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 0,
+        "df": 7.2,
+        "p": 1
+      }
+    },
+    {
+      "id": "REF-13",
+      "category": "two-sample-welch",
+      "description": "Welch with one constant group A=[5,5,5,5], B=[2,4,6,8,10]",
+      "input": {
+        "a": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "b": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": -0.7071067811865476,
+        "df": 4,
+        "p": 0.5185185185185186
+      }
+    },
+    {
+      "id": "REF-14",
+      "category": "two-sample-welch",
+      "description": "Welch nonzero null difference delta0=2.5",
+      "input": {
+        "a": [
+          12,
+          14,
+          16,
+          19,
+          20
+        ],
+        "b": [
+          9,
+          10,
+          11,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "nullDifference": 2.5,
+        "alternative": "greater",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 1.0993926032891665,
+        "df": 5.8755640510472755,
+        "p": 0.15729508750055374
+      }
+    },
+    {
+      "id": "REF-15",
+      "category": "two-sample-student",
+      "description": "Pooled Student minimum sample size n1=2, n2=2",
+      "input": {
+        "a": [
+          10,
+          14
+        ],
+        "b": [
+          4,
+          6
+        ],
+        "nullDifference": 0,
+        "alternative": "two-sided",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 3.1304951684997055,
+        "df": 2,
+        "p": 0.08867762313423293
+      }
+    },
+    {
+      "id": "REF-16",
+      "category": "paired",
+      "description": "Paired nonzero null difference delta0=1.5, greater alternative",
+      "input": {
+        "a": [
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "b": [
+          8,
+          11,
+          12,
+          13,
+          16
+        ],
+        "nullDifference": 1.5,
+        "alternative": "greater",
+        "alpha": 0.05
+      },
+      "expected": {
+        "t": 1.5811388300841898,
+        "df": 4,
+        "p": 0.0945018292275877
+      }
+    },
+    {
+      "id": "REF-17",
+      "category": "p-value",
+      "description": "Deep tail two-sided p-value: t=12, df=20 (must not underflow or lose tail accuracy)",
+      "input": {
+        "t": 12,
+        "df": 20,
+        "alternative": "two-sided"
+      },
+      "expected": {
+        "p": 1.359555702588066e-10
+      }
+    },
+    {
+      "id": "REF-18",
+      "category": "p-value",
+      "description": "Very deep tail two-sided p-value: t=50, df=10",
+      "input": {
+        "t": 50,
+        "df": 10,
+        "alternative": "two-sided"
+      },
+      "expected": {
+        "p": 2.47431032930268e-13
+      }
+    },
+    {
+      "id": "REF-19",
+      "category": "p-value",
+      "description": "Fractional df p-value: t=-3.25, df=7.432, less alternative",
+      "input": {
+        "t": -3.25,
+        "df": 7.432,
+        "alternative": "less"
+      },
+      "expected": {
+        "p": 0.006469593412968314
+      }
+    },
+    {
+      "id": "REF-20",
+      "category": "p-value",
+      "description": "Cauchy case df=1, t=1 two-sided (exact 0.5)",
+      "input": {
+        "t": 1,
+        "df": 1,
+        "alternative": "two-sided"
+      },
+      "expected": {
+        "p": 0.5
+      }
+    },
+    {
+      "id": "REF-21",
+      "category": "p-value",
+      "description": "Large df=10000, t=1.96 two-sided (approaches normal ~0.05002)",
+      "input": {
+        "t": 1.96,
+        "df": 10000,
+        "alternative": "two-sided"
+      },
+      "expected": {
+        "p": 0.05002352023183303
+      }
+    },
+    {
+      "id": "REF-22",
+      "category": "critical-value",
+      "description": "Exact Cauchy critical value df=1, alpha=0.05 two-sided",
+      "input": {
+        "df": 1,
+        "alpha": 0.05,
+        "twoSided": true
+      },
+      "expected": {
+        "tCritical": 12.706204736432095
+      }
+    },
+    {
+      "id": "REF-23",
+      "category": "critical-value",
+      "description": "Exact df=2 critical value alpha=0.05 two-sided",
+      "input": {
+        "df": 2,
+        "alpha": 0.05,
+        "twoSided": true
+      },
+      "expected": {
+        "tCritical": 4.302652729911275
+      }
+    },
+    {
+      "id": "REF-24",
+      "category": "critical-value",
+      "description": "Fractional df=5.8755640510472755, alpha=0.05 two-sided",
+      "input": {
+        "df": 5.8755640510472755,
+        "alpha": 0.05,
+        "twoSided": true
+      },
+      "expected": {
+        "tCritical": 2.459528721488302
+      }
+    },
+    {
+      "id": "REF-25",
+      "category": "critical-value",
+      "description": "Extreme tail critical value df=30, alpha=1e-6 one-sided",
+      "input": {
+        "df": 30,
+        "alpha": 1e-06,
+        "twoSided": false
+      },
+      "expected": {
+        "tCritical": 5.871117120418882
+      }
+    }
+  ]
+}

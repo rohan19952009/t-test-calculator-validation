@@ -1,0 +1,20 @@
+name: Verify SciPy Benchmarks & Open CSV Datasets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install NumPy & SciPy
+        run: python -m pip install --quiet numpy scipy
+      - name: Verify benchmarks & open CSV teaching datasets
+        run: python scripts/verify_benchmarks.py

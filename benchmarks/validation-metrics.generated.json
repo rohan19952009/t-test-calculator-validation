@@ -1,0 +1,22 @@
+{
+  "generatedFrom": [
+    "tests/reference/scipy-generated-benchmark.json",
+    "vitest-json-report"
+  ],
+  "scipy": {
+    "version": "1.18.1",
+    "seed": 20261214,
+    "staticReferenceCases": 25,
+    "randomizedTTests": 1200,
+    "distributionTails": 108,
+    "distributionQuantiles": 99,
+    "totalCases": 1432
+  },
+  "vitest": {
+    "testFiles": 16,
+    "passedTestFiles": 16,
+    "totalTests": 114,
+    "passedTests": 114,
+    "failedTests": 0
+  }
+}

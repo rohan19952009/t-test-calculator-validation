@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite these open t-test benchmarks, teaching CSV datasets, or validation scripts, please cite this work."
+type: dataset
+title: "T-Test Calculator — Open Numerical Validation Suite & Teaching Datasets (Engine v2.0.0)"
+version: "2.0.0"
+date-released: "2026-12-15"
+url: "https://t-test-calculator.com/methodology"
+repository-code: "https://github.com/rohan19952009/t-test-calculator-validation"
+license: MIT
+authors:
+  - name: "T-Test Calculator Statistical & Editorial Team"
+    website: "https://t-test-calculator.com/about"
+keywords:
+  - t-test
+  - welch-t-test
+  - statistical-validation
+  - scipy
+  - open-educational-resources
+  - teaching-datasets
+  - apa-format
