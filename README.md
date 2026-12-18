@@ -59,4 +59,4 @@ All calculations on [t-test-calculator.com](https://t-test-calculator.com/) exec
 ## Citation
 If you use these open datasets, validation vectors, classroom handouts, or Remote MCP tools in a syllabus, LibGuide, or paper, see [`CITATION.cff`](./CITATION.cff) or cite:
 
-> Rohan. (2026). *T-Test Calculator — Open Numerical Validation Suite & 36 CC0 Teaching Datasets (Release v3.3.0, Engine v2.0.0)*. https://t-test-calculator.com/methodology
+> Rohan. (2026). *T-Test Calculator — Open Numerical Validation Suite & 36 CC0 Teaching Datasets (Release v3.3.1, Engine v2.0.0)*. https://t-test-calculator.com/methodology

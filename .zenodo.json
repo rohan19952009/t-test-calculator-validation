@@ -1,0 +1,58 @@
+{
+  "title": "T-Test Calculator — Open Numerical Validation Suite, 36 CC0 Teaching Datasets & Remote MCP Reference",
+  "upload_type": "dataset",
+  "description": "<p>Independent Python <strong>SciPy 1.18.1</strong> numerical validation vectors, a reproducible <strong>10,000-trial Welch vs. Student Monte Carlo study</strong>, <strong>36 open CC0 synthetic CSV teaching datasets</strong> (30 worked-example labs + 6 core benchmarks), an ad-free 2-page printable formula and APA 7th handout, and machine-readable connection documentation for the public Remote MCP Server backing <a href=\"https://t-test-calculator.com/\">t-test-calculator.com</a>.</p><ul><li><strong>Live Calculator &amp; Reference Platform (196 verified pages):</strong> <a href=\"https://t-test-calculator.com/\">https://t-test-calculator.com/</a></li><li><strong>Open Numerical Validation Ledger:</strong> <a href=\"https://t-test-calculator.com/methodology\">https://t-test-calculator.com/methodology</a></li><li><strong>10,000-Trial Software Defaults Study:</strong> <a href=\"https://t-test-calculator.com/studies/welch-vs-student-software-defaults\">https://t-test-calculator.com/studies/welch-vs-student-software-defaults</a></li><li><strong>Open Teaching CSV Datasets Hub:</strong> <a href=\"https://t-test-calculator.com/open-teaching-datasets\">https://t-test-calculator.com/open-teaching-datasets</a></li><li><strong>Effect Size Benchmarks Hub (Cohen's d 0.10–2.00):</strong> <a href=\"https://t-test-calculator.com/effect-size\">https://t-test-calculator.com/effect-size</a></li><li><strong>Public Remote MCP Endpoint (Stateless Cloudflare Edge):</strong> <a href=\"https://mcp.t-test-calculator.com/\">https://mcp.t-test-calculator.com/</a></li></ul>",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Rohan",
+      "affiliation": "T-Test Calculator / Rohan Growth Lab"
+    }
+  ],
+  "keywords": [
+    "t-test",
+    "Welch t-test",
+    "Student t-test",
+    "paired t-test",
+    "one-sample t-test",
+    "SciPy",
+    "statistical validation",
+    "Monte Carlo simulation",
+    "Cohen's d",
+    "Hedges' g",
+    "non-central t-distribution",
+    "statistical power",
+    "APA 7th edition",
+    "open educational resources",
+    "teaching datasets",
+    "Model Context Protocol"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://t-test-calculator.com/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://t-test-calculator.com/methodology",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://t-test-calculator.com/open-teaching-datasets",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://t-test-calculator.com/studies/welch-vs-student-software-defaults",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://mcp.t-test-calculator.com/",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}
