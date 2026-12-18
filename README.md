@@ -1,6 +1,7 @@
 # t-test-calculator.com — Open Numerical Validation Suite, 36 CC0 Teaching Datasets & Remote MCP Server
 
 [![Verify SciPy Benchmarks](https://github.com/rohan19952009/t-test-calculator-validation/actions/workflows/verify-benchmarks.yml/badge.svg)](https://github.com/rohan19952009/t-test-calculator-validation/actions/workflows/verify-benchmarks.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25387023.svg)](https://doi.org/10.5281/zenodo.25387023)
 
 Independent Python SciPy 1.18.1 numerical validation vectors, reproducible 10,000-trial Welch vs. Student Monte Carlo study outputs, **36 open CC0 synthetic CSV teaching datasets** (`30` worked-example labs + `6` core benchmark CSVs), an ad-free 2-page printable classroom formula handout, and connection guides for the **public Remote MCP Server** backing **[t-test-calculator.com](https://t-test-calculator.com/)**.
 
@@ -57,6 +58,9 @@ python scripts/verify_benchmarks.py
 All calculations on [t-test-calculator.com](https://t-test-calculator.com/) execute 100% locally in your web browser (including the 10,000-resample BCa bootstrap Web Worker). The public Remote MCP endpoint (`https://mcp.t-test-calculator.com/mcp`) runs 100% stateless in memory on Cloudflare Edge and never logs or stores user datasets.
 
 ## Citation
-If you use these open datasets, validation vectors, classroom handouts, or Remote MCP tools in a syllabus, LibGuide, or paper, see [`CITATION.cff`](./CITATION.cff) or cite:
+If you use these open datasets, validation vectors, classroom handouts, or Remote MCP tools in a syllabus, LibGuide, or paper, see [`CITATION.cff`](./CITATION.cff) or cite the permanent CERN/Zenodo archive:
 
-> Rohan. (2026). *T-Test Calculator — Open Numerical Validation Suite & 36 CC0 Teaching Datasets (Release v3.3.1, Engine v2.0.0)*. https://t-test-calculator.com/methodology
+- **All versions (Concept DOI):** [`10.5281/zenodo.25387023`](https://doi.org/10.5281/zenodo.25387023)
+- **Version `v3.3.1` Archive:** [`10.5281/zenodo.25387025`](https://doi.org/10.5281/zenodo.25387025) ([Zenodo Record](https://zenodo.org/records/25387025))
+
+> Rohan. (2026). *T-Test Calculator — Open Numerical Validation Suite, 36 CC0 Teaching Datasets & Remote MCP Reference (v3.3.1)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25387023

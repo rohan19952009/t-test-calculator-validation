@@ -3,7 +3,15 @@ message: "If you cite these open t-test benchmarks, teaching CSV datasets, valid
 type: dataset
 title: "T-Test Calculator — Open Numerical Validation Suite & 36 CC0 Teaching Datasets (Engine v2.0.0)"
 version: "3.3.1"
+doi: 10.5281/zenodo.25387023
 date-released: "2026-12-18"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25387023
+    description: "Concept DOI representing all archived versions on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.25387025
+    description: "Version v3.3.1 archival snapshot on Zenodo"
 url: "https://t-test-calculator.com/methodology"
 repository-code: "https://github.com/rohan19952009/t-test-calculator-validation"
 license: MIT
